@@ -1,0 +1,21 @@
+# Build directories
+build/
+bin/
+lib/
+*.dSYM/
+.cache/
+
+# IDE/Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Benchmarks
+benchmark_results.txt
+optimization_log.txt
+
+# Executables (if compiled in place)
+src/matching_engine
+benchmarks/run_benchmark
+run_benchmark
+matching_engine
